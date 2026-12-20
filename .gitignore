@@ -1,0 +1,12 @@
+.DS_Store
+.build/
+dist/
+node_modules/
+.vscode-test/
+idea/.gradle/
+idea/bin/
+idea/.intellijPlatform/
+idea/build/
+idea/hs_err_pid*.log
+.idea/
+*.log

@@ -1,0 +1,65 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    name: Build and publish
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '26'
+          cache: npm
+          cache-dependency-path: vscode/package-lock.json
+      - name: Build VS Code extension
+        run: |
+          npm --prefix vscode ci
+          node scripts/package-vsix.mjs
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '25'
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Build IntelliJ plugin
+        working-directory: idea
+        run: ./gradlew buildPlugin --no-daemon
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          set -eu
+          vsix=$(ls dist/osu-type-vscode-*.vsix)
+          zip=$(ls idea/build/distributions/osu-type-idea-*.zip)
+          sha256sum "$vsix" "$zip" > checksums.txt
+          {
+            echo "## osu-type $TAG"
+            echo
+            echo "Automated release for tag \`$TAG\`."
+            echo
+            echo '### Install'
+            echo
+            echo '- VS Code: `code --install-extension osu-type-vscode-1.0.0.vsix`'
+            echo '- IntelliJ IDEA (2024.3+): Settings -> Plugins -> Install Plugin from Disk'
+            echo
+            echo '### Checksums (SHA-256)'
+            echo
+            echo '```'
+            cat checksums.txt
+            echo '```'
+          } > release-notes.md
+          gh release create "$TAG" "$vsix" "$zip" \
+            --title "osu-type $TAG" \
+            --notes-file release-notes.md

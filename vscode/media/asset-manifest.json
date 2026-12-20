@@ -1,0 +1,666 @@
+{
+  "resourcePackage": "ppy.osu.Game.Resources",
+  "resourcePackageVersion": "2026.710.0",
+  "resourceCommit": "d8d01c29ce0f298159aea3644b947d8b4a1882a2",
+  "nupkgSha256": "12f731431f4aabff72e68c7b7e6c1549bfc95180dfdc3de3ff7b8e812e0aa5bd",
+  "files": [
+    {
+      "path": "OSU-LICENCE.md",
+      "sourcePath": "LICENCE.md",
+      "bytes": 17893,
+      "sha256": "30b914824784b6ba6b30a44b22bea4f3c6fbc10f3f0e74fde5ca76a92ef57244",
+      "gitBlob": "43fbc03ee6503654f5aa2b222f92238ff181deba"
+    },
+    {
+      "path": "Samples/Gameplay/combobreak.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/combobreak.mp3",
+      "bytes": 20880,
+      "sha256": "6399731b7eac8bf80de4121e0257f1e4416e871b3ed9c3523da236dbbe8ffddc",
+      "gitBlob": "64415cbdc94ca385ea239eaa294a5f55cebb860e"
+    },
+    {
+      "path": "Samples/Gameplay/drum-hitnormal.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/drum-hitnormal.wav",
+      "bytes": 292688,
+      "sha256": "225250601325a4e4f1cddda8ccbd5c9546171a74d6ef1e6fcda67c62ae6e6e28",
+      "gitBlob": "f86cca066886af7935ed6a0757f908e730d93346"
+    },
+    {
+      "path": "Samples/Gameplay/failsound.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/failsound.wav",
+      "bytes": 336830,
+      "sha256": "0325071221bd8d3190c917635f05ae2fc0e72e5dd31b4c9f116144bf5e6b7269",
+      "gitBlob": "9456f017bd99e23c938721d6539c899f12720f94"
+    },
+    {
+      "path": "Samples/Gameplay/normal-hitclap.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/normal-hitclap.wav",
+      "bytes": 106756,
+      "sha256": "db11fa8e0a404f5cc10d370e203c813a2feff93d574c6d62aecd311214f00560",
+      "gitBlob": "96ac66b48c687b9292c1e9f7ecb74b06b2735eb0"
+    },
+    {
+      "path": "Samples/Gameplay/normal-hitfinish.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/normal-hitfinish.wav",
+      "bytes": 194068,
+      "sha256": "9e2beca4756ff1d5749719477ffcfc125f40b5c6500acb4e55381ac6f12661be",
+      "gitBlob": "9257324384d289d339754488ce925c278da79321"
+    },
+    {
+      "path": "Samples/Gameplay/normal-hitnormal.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/normal-hitnormal.wav",
+      "bytes": 76836,
+      "sha256": "f600fefe9e61f559278f05936559da10a45cc001413486e7d80786efca31b160",
+      "gitBlob": "05e8f0d688e56577b62557f58067752f23227e09"
+    },
+    {
+      "path": "Samples/Gameplay/normal-hitwhistle.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/normal-hitwhistle.wav",
+      "bytes": 90104,
+      "sha256": "89f185f8065c33a2d43b32d02b8f8fb9a2397a8859ccf34e97f4d02ee9968017",
+      "gitBlob": "25f6dd4ef45d35ccbd79e64e3750418a8f3cf657"
+    },
+    {
+      "path": "Samples/Gameplay/sectionfail.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/sectionfail.mp3",
+      "bytes": 25578,
+      "sha256": "ad0200b88cef0c05616b8018e8c9b4d6bca870f3204c81e458fbac5a456d2d4e",
+      "gitBlob": "c10a02e09869aa395facc54628b9d35c21425f52"
+    },
+    {
+      "path": "Samples/Gameplay/sectionpass.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/sectionpass.mp3",
+      "bytes": 27144,
+      "sha256": "325ec55047a0cd2b93522ae2b896b22c217f59cd6821b39f2a8898680ac33258",
+      "gitBlob": "396f70113da2a9d582e8b6a956daab5919de666d"
+    },
+    {
+      "path": "Samples/Gameplay/soft-hitnormal.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Gameplay/soft-hitnormal.wav",
+      "bytes": 259964,
+      "sha256": "03a758aadc95f8769539ead5083f1d724d01f88a4f7b9167aedd390a1e70d964",
+      "gitBlob": "9f99da0d6332531b4a631c692012c09004db4c98"
+    },
+    {
+      "path": "Samples/Keyboard/deselect.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/deselect.wav",
+      "bytes": 35128,
+      "sha256": "912b69e0d33d53f0398672cae204494ee0f2573e607c7b4e5a7ccc553343671f",
+      "gitBlob": "df5e2318fa3528c6456154cd2a589c53e6e8dc2e"
+    },
+    {
+      "path": "Samples/Keyboard/key-caps.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-caps.mp3",
+      "bytes": 5082,
+      "sha256": "e2b875c79d9476a649526b2ce68a64ac932c12bb4ed9ba894b6c53e43d7a1edb",
+      "gitBlob": "935970944364710238c256fbc1d14b411bda5c30"
+    },
+    {
+      "path": "Samples/Keyboard/key-confirm.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-confirm.mp3",
+      "bytes": 12605,
+      "sha256": "8552be4e8dd623b3fd5fe6e9c8477e948d31334d7030a8cb60721cb647a4ae17",
+      "gitBlob": "aac2e575249bee79291d17994bd5bf0321b19cb3"
+    },
+    {
+      "path": "Samples/Keyboard/key-delete.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-delete.mp3",
+      "bytes": 10934,
+      "sha256": "ac4d7f7211a4fe82bded30df3905be811f4061dc47fddd22ec1700b8c60a353a",
+      "gitBlob": "4202f97cb144cc74d05b7e3d133493dcd8939bfa"
+    },
+    {
+      "path": "Samples/Keyboard/key-invalid.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-invalid.wav",
+      "bytes": 20716,
+      "sha256": "f7d31df5a5eee33a0e4727d97f73f9a3aaf52bfad683603e2bd8c7f08d59b452",
+      "gitBlob": "372dd0fc108e10384392cced5a213a8f6b660310"
+    },
+    {
+      "path": "Samples/Keyboard/key-movement.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-movement.mp3",
+      "bytes": 10934,
+      "sha256": "a325b48669f4b1dc93b7411077a0f8525bc0ef4b592673003cf7adebca5b7127",
+      "gitBlob": "42f3070363e9d59c21f890d2bd4d3da1e79a2060"
+    },
+    {
+      "path": "Samples/Keyboard/key-press-1.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-press-1.mp3",
+      "bytes": 25144,
+      "sha256": "07dc0a9adee1e71ece09203103a8b68a60ccf91827be056d19d74e2724745a71",
+      "gitBlob": "3235f0fd157e43d1cebe65454f6338286e9aa2e3"
+    },
+    {
+      "path": "Samples/Keyboard/key-press-2.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-press-2.mp3",
+      "bytes": 30160,
+      "sha256": "fce213554c731a804e5bcdf030a6d495cffcfbea146a8b6f77567a6ab6a3bb20",
+      "gitBlob": "921926e7f82a3b395c034a76b913272df31d3bcc"
+    },
+    {
+      "path": "Samples/Keyboard/key-press-3.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-press-3.mp3",
+      "bytes": 41863,
+      "sha256": "74246cdfe312ed30d3fafaba11041f31b627fd5886b51eb0d3fae5340376e24f",
+      "gitBlob": "d1661b829086de1b13bc85c729e13c9b93aa711b"
+    },
+    {
+      "path": "Samples/Keyboard/key-press-4.mp3",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/key-press-4.mp3",
+      "bytes": 30160,
+      "sha256": "cde615a1184303600e4f225cd98c5048aed4f74f045db2edd639b6a7c0d38145",
+      "gitBlob": "914b635d4f29aa96ca0d1e2599109713a417ba9e"
+    },
+    {
+      "path": "Samples/Keyboard/select-all.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/select-all.wav",
+      "bytes": 24312,
+      "sha256": "2a5e5ca00814fe3ec9755effea3563e0ba55bd9905c37dbf02a6094483de6444",
+      "gitBlob": "df5303e06f6bfe45690e8a0ad00f28b09000ec32"
+    },
+    {
+      "path": "Samples/Keyboard/select-char.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/select-char.wav",
+      "bytes": 7576,
+      "sha256": "3f5a313f9410d715849bfe0a98e1c997d401464f767d25d4649667cdf13bd027",
+      "gitBlob": "96a3bece144a0f26275317a0080fa10c02853717"
+    },
+    {
+      "path": "Samples/Keyboard/select-word.wav",
+      "sourcePath": "osu.Game.Resources/Samples/Keyboard/select-word.wav",
+      "bytes": 18928,
+      "sha256": "a08fdfef0d3054060715332137eb725dd7dd9a852e72715c0f7ac88ccd0f9aa7",
+      "gitBlob": "e0ae66f8bef3001cf435e6423e1bc05358c0b9a9"
+    },
+    {
+      "path": "Samples/SongSelect/confirm-selection.wav",
+      "sourcePath": "osu.Game.Resources/Samples/SongSelect/confirm-selection.wav",
+      "bytes": 288738,
+      "sha256": "b1a49936af6c944260e8188b9909525e862e7630093e8050835eff0e279dfaef",
+      "gitBlob": "392cc61041cbbe8556235a9143b26f3ce64714b2"
+    },
+    {
+      "path": "Samples/UI/bss-complete.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-complete.wav",
+      "bytes": 145368,
+      "sha256": "471a31bf4c9c597187d72c6885aeae1291085432f231d2fbf7c7c78ace511f51",
+      "gitBlob": "357fe853f2087e87802c17ee5026338e4e35a0e9"
+    },
+    {
+      "path": "Samples/UI/bss-progress.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-progress.wav",
+      "bytes": 7716,
+      "sha256": "dd962f157d62e79c65443f502551730eb5ff1a6f2d8ec9688ee9cac616f8a14b",
+      "gitBlob": "30da755f86dbbbcceb0e239a5bc40d92c1482ae1"
+    },
+    {
+      "path": "Samples/UI/bss-stage-0.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-stage-0.wav",
+      "bytes": 62460,
+      "sha256": "d0bc7304873173c5956125e821c451eab0898bf29e72f8a39dd143f2f3579baf",
+      "gitBlob": "66013f325e37a09c739a200d6d134ca733a311a8"
+    },
+    {
+      "path": "Samples/UI/bss-stage-1.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-stage-1.wav",
+      "bytes": 62164,
+      "sha256": "db25d94080fe4970858a417d289ed14028d4a131b7204eb8e4c3f200b69f4578",
+      "gitBlob": "876cf36246125c2cbde520f74c9a200e4bf9ac9c"
+    },
+    {
+      "path": "Samples/UI/bss-stage-2.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-stage-2.wav",
+      "bytes": 62064,
+      "sha256": "343851c40b5d135b4e7cf98842f5ef06bbc3a20477e34fca20956747b001bb6b",
+      "gitBlob": "a272b4f54919a9835a210adf8ff0057049387c7a"
+    },
+    {
+      "path": "Samples/UI/bss-stage-3.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/bss-stage-3.wav",
+      "bytes": 62244,
+      "sha256": "ff0950efd7ed5e50a4920b773e34b8795c3e6077b33c276e1409e06879f2b823",
+      "gitBlob": "0b6b10f5e2eca90441a4d37c5253aaa0447bc9a8"
+    },
+    {
+      "path": "Samples/UI/button-hover.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/button-hover.wav",
+      "bytes": 26566,
+      "sha256": "0b4883cb9e0841ff3d25322e8b767265e8606d409f7c2756b7c46a203059bd5a",
+      "gitBlob": "152511399a553a12f844aaa0fed71a4026650c5e"
+    },
+    {
+      "path": "Samples/UI/button-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/button-select.wav",
+      "bytes": 170626,
+      "sha256": "83584559937d797c35e5111a0bf0e280cbd30fc824e2e511cd25c0cba281fa8e",
+      "gitBlob": "6cde2a18c74a8ccd23298c351a6defe2d5ff0c02"
+    },
+    {
+      "path": "Samples/UI/button-sidebar-hover.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/button-sidebar-hover.wav",
+      "bytes": 48176,
+      "sha256": "00f4de94d67247b937e980a19124e42efa89b95baee37bca8739615ea38b69ea",
+      "gitBlob": "5ad3634f6d422c71d1a6bf0058b923ecd76f3d4f"
+    },
+    {
+      "path": "Samples/UI/button-sidebar-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/button-sidebar-select.wav",
+      "bytes": 82732,
+      "sha256": "3a8730864197d26a9904a4b841e0bceae265c61b8a3b7e6adfdb00c00fde6b34",
+      "gitBlob": "1552658b9cdf4db3ba5f971aa71c07b0f7a945a5"
+    },
+    {
+      "path": "Samples/UI/check-off.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/check-off.wav",
+      "bytes": 48152,
+      "sha256": "a6b5b3ca9ade9ebaf5d1a88f9cf7c78ae8ac9d8d59c9e992893ce25756d5fe8c",
+      "gitBlob": "9a8720b1744ced1c9e017c75deb09f0f94cb4acb"
+    },
+    {
+      "path": "Samples/UI/check-on.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/check-on.wav",
+      "bytes": 48152,
+      "sha256": "42f5d244b6586e0d836d2cc2b611e6bca70e2df117412e11cc64ab001275cb49",
+      "gitBlob": "85bbe202d36ea59f7d0acf739b7ed3a707887fab"
+    },
+    {
+      "path": "Samples/UI/cursor-tap.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/cursor-tap.wav",
+      "bytes": 12110,
+      "sha256": "df5b433b6df465f26aa5af49508142100bb7ce5ebc878eed00da12e9b62a7920",
+      "gitBlob": "64ecd0d9fd489ab73a7d9d7ed5a6686d51ef361f"
+    },
+    {
+      "path": "Samples/UI/default-hover.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/default-hover.wav",
+      "bytes": 12110,
+      "sha256": "93870cdb894cf81268c48c23d789626ce3f78b69ee2f69b247c9b44c06c4d2ab",
+      "gitBlob": "e7c66e25cb67f72a5951a160ee0773ec2a36cba9"
+    },
+    {
+      "path": "Samples/UI/default-select-disabled.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/default-select-disabled.wav",
+      "bytes": 12110,
+      "sha256": "634484e3fd87df464fc7331560acf1f399c8ef59e15c2b1b670cbd494101595c",
+      "gitBlob": "8bfdf7339a550c1ec8b91098e55541ba5303149a"
+    },
+    {
+      "path": "Samples/UI/default-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/default-select.wav",
+      "bytes": 14238,
+      "sha256": "0ed4e0dcd688ac58d25dd2ab5ab96cd192090cc99e1e99087688209a321da1c1",
+      "gitBlob": "057d761b57251b534f5e56686f738a1cbbba8175"
+    },
+    {
+      "path": "Samples/UI/dialog-cancel-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-cancel-select.wav",
+      "bytes": 82732,
+      "sha256": "49d549574eaf47df85b9b4d2d555084960361c143f7cc92c7f494d995d695532",
+      "gitBlob": "4e3a503492b3da761d924bf166606ed759fe2b26"
+    },
+    {
+      "path": "Samples/UI/dialog-dangerous-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-dangerous-select.wav",
+      "bytes": 82732,
+      "sha256": "cd72fb87ae66a2ff289007aa27f3b33eb0157ae59d2aca157fbfa26d17428c54",
+      "gitBlob": "4bc81c72343203ad1882214d720022585a6ecf51"
+    },
+    {
+      "path": "Samples/UI/dialog-dangerous-tick.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-dangerous-tick.wav",
+      "bytes": 40378,
+      "sha256": "2cd754fd96d8e75c6b0525eba923a37b2d6d5a8f70a49929ef2d90e6e2793038",
+      "gitBlob": "a1d004b5b671b5e464d8218be0f344b4ce841760"
+    },
+    {
+      "path": "Samples/UI/dialog-ok-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-ok-select.wav",
+      "bytes": 82732,
+      "sha256": "2f86a8e22106423dded6bdbbaa85dfaa5143835ac739d158d87a5773378a6bdc",
+      "gitBlob": "b36000dd01846245a3a9bd45d22a34ac9a95b376"
+    },
+    {
+      "path": "Samples/UI/dialog-pop-in.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-pop-in.wav",
+      "bytes": 103404,
+      "sha256": "2e513e70228cd98574ba1e603dd236442442c185f787d7ea891d933796441e4e",
+      "gitBlob": "07fc7b8ea3ede97a4da0b2deb621cbccec555d61"
+    },
+    {
+      "path": "Samples/UI/dialog-pop-out.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dialog-pop-out.wav",
+      "bytes": 72208,
+      "sha256": "e5fdc8b213229f3d4dee564dff5d9a4ee174ff4710abec27b0a79afdf954bb59",
+      "gitBlob": "64b3edea8e5dccd6044c4497efbff1794a279bbc"
+    },
+    {
+      "path": "Samples/UI/dropdown-close.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dropdown-close.wav",
+      "bytes": 41422,
+      "sha256": "61b0ddf7826e49582672f5f6a48e7e55c9ac66d4923675f76e973c57df1b0315",
+      "gitBlob": "37bc80da279f907957d8aec74525e347a79227ed"
+    },
+    {
+      "path": "Samples/UI/dropdown-open.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/dropdown-open.wav",
+      "bytes": 62094,
+      "sha256": "2e946c60e39531b7aa4b91a81291fa9bf3d8af60298c513077e45affcc0f41eb",
+      "gitBlob": "ab0840918bee1bf3414fa5b0bf06925d478f6989"
+    },
+    {
+      "path": "Samples/UI/generic-error.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/generic-error.wav",
+      "bytes": 51312,
+      "sha256": "7d3bcf64006b2a1342416ef847a6bb2428a99d4d96264e974661739fd9677c35",
+      "gitBlob": "6be67e339d188f62312fc263598270bf323bbc94"
+    },
+    {
+      "path": "Samples/UI/item-swap.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/item-swap.wav",
+      "bytes": 20716,
+      "sha256": "40102b265f46d6fb9bb7c571cbe5401e08742e1b438ef5e68d206f1aad7d0c31",
+      "gitBlob": "381a63994f57c85e15ac49daba11455c9536f502"
+    },
+    {
+      "path": "Samples/UI/menu-close.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/menu-close.wav",
+      "bytes": 24820,
+      "sha256": "09c867d63a495502793fc83f4cb70352a616c190df572c7f5d432ee18d302410",
+      "gitBlob": "f9b0e6065a215e9e64c8b7dd171afb188695ed50"
+    },
+    {
+      "path": "Samples/UI/menu-open-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/menu-open-select.wav",
+      "bytes": 14334,
+      "sha256": "53100cef615a95a5555490e25780fc43f8dfdd77c84d47914c4c99c598648ebd",
+      "gitBlob": "ab7dca865b4e7650d0a32f9828270dfd5374991d"
+    },
+    {
+      "path": "Samples/UI/menu-open.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/menu-open.wav",
+      "bytes": 26722,
+      "sha256": "3e70ae4a441171bd29f548fdbfd23edc8a119d51f6290619921b8a1ceae3e32b",
+      "gitBlob": "c44c66695c3f61a8202bc3a01d4e6c507f07f506"
+    },
+    {
+      "path": "Samples/UI/menu-sub-open.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/menu-sub-open.wav",
+      "bytes": 25654,
+      "sha256": "9ae4c9202bad7926e5c63f1b63bb3a6816d81b47691c81a93a4d3bd75237e1e8",
+      "gitBlob": "7f4ec49ab7d96bc957cd53ccb47b183d3fd15336"
+    },
+    {
+      "path": "Samples/UI/metronome-latch.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/metronome-latch.wav",
+      "bytes": 41388,
+      "sha256": "e61301438a6bffad10ae6c7d80c3455c2de62610194cf154802e1ee74311ea30",
+      "gitBlob": "d5c23cb491cbb563f6faed3ac7c4464f7235a4e0"
+    },
+    {
+      "path": "Samples/UI/metronome-tick-downbeat.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/metronome-tick-downbeat.wav",
+      "bytes": 41388,
+      "sha256": "709397cf99683c982f4d9dc25fec669ae1d6a3322fdf9c2a5d46fbefe3a4d20b",
+      "gitBlob": "cd12bb2a4daa25c29c3e77be0c2013b979e6c245"
+    },
+    {
+      "path": "Samples/UI/metronome-tick.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/metronome-tick.wav",
+      "bytes": 41388,
+      "sha256": "d0bbf80610abc3e7a17fbe9b384fd3616907afba824899605e95d392a8054ec4",
+      "gitBlob": "57446381cae17703e5d4056a8952ff3a8d5b748c"
+    },
+    {
+      "path": "Samples/UI/noclick-hover.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/noclick-hover.wav",
+      "bytes": 3560,
+      "sha256": "4ac5ad6618c863d859b84384e19a5da6060cd7365d0773ac78c6825596a0f144",
+      "gitBlob": "120ef96f7f0da37c279afa52e3508ec30d5d90ee"
+    },
+    {
+      "path": "Samples/UI/noclick-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/noclick-select.wav",
+      "bytes": 44,
+      "sha256": "991cd2a53281fab26a26b23f2b3d7a020e277b83978ea36796679e0952ae7575",
+      "gitBlob": "878bf23ceab94d07389dc32df995862f4da2b0c9"
+    },
+    {
+      "path": "Samples/UI/notch-tick.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notch-tick.wav",
+      "bytes": 24138,
+      "sha256": "ab9e59d132c610a30aad9425ffcbbdee9b706ea6e4523a87fba834f68c2fe5d9",
+      "gitBlob": "c46cfc090f5359f597994f9362263c22f0318ad0"
+    },
+    {
+      "path": "Samples/UI/notification-cancel.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-cancel.wav",
+      "bytes": 62454,
+      "sha256": "3bfc39fab9a1e665912a9c12ba7ba5937daec1653652073896b70cbf3b77d331",
+      "gitBlob": "fa02fc92cb21bfdfc35124648b37a904643a3a72"
+    },
+    {
+      "path": "Samples/UI/notification-default.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-default.wav",
+      "bytes": 62598,
+      "sha256": "19e8f6c16311338e45d17a88604c94fdd763d65ba63496714e094c48b519eb48",
+      "gitBlob": "d337f1a0789fccd87d8de810b3450153be6ce99b"
+    },
+    {
+      "path": "Samples/UI/notification-done.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-done.wav",
+      "bytes": 62626,
+      "sha256": "8c5a6ab1aec5940cb77bf99c31eb8ac42a35d4a71cbbf5dd4fc697ec68e187aa",
+      "gitBlob": "4cc2ddfd7160c623f72f25b6fd194d1875550699"
+    },
+    {
+      "path": "Samples/UI/notification-error.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-error.wav",
+      "bytes": 62566,
+      "sha256": "b83222a7b3d3940a964a90ba40870920a4568f522467bf77bf59a36e502c0e25",
+      "gitBlob": "74fdbdbca5902878f4f847929ca7b1de58707bab"
+    },
+    {
+      "path": "Samples/UI/notification-friend-offline.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-friend-offline.wav",
+      "bytes": 67396,
+      "sha256": "74d41b564d2a164095a0034b450db44d41ec0b946003ccc29dfb2bded555c96b",
+      "gitBlob": "30ca8c9177b828d472f30cb6c8599f5bc101bca4"
+    },
+    {
+      "path": "Samples/UI/notification-friend-online.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-friend-online.wav",
+      "bytes": 67396,
+      "sha256": "9f43d198602b21fe05a6b4f1a432286ad58835f302c8ba44206e6c88c7d2d2cf",
+      "gitBlob": "b17ddebb2a9e45a2ce70ee982f2ab5e5b6f2b564"
+    },
+    {
+      "path": "Samples/UI/notification-mention.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/notification-mention.wav",
+      "bytes": 62682,
+      "sha256": "2295d9c8a23e6a5a43c81b3da2db9706b16374a3ec085dfb940e376d4a412501",
+      "gitBlob": "0c953a70efa28320970cbdd06410c4216bfd51ee"
+    },
+    {
+      "path": "Samples/UI/osd-change.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/osd-change.wav",
+      "bytes": 21390,
+      "sha256": "1c2c84abc62224798ada370f187a2fb49403c4b339425802f594c50358147c3d",
+      "gitBlob": "dad28b153737da3ea5a7896376dec545e1440510"
+    },
+    {
+      "path": "Samples/UI/osd-off.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/osd-off.wav",
+      "bytes": 33154,
+      "sha256": "23727b4ffb2bc40a98190a505bd87758bcde0c85d0913eb7b8cd5800cf8f3cc1",
+      "gitBlob": "32964e1021151684f8aabb0f43fd05fe9b874f59"
+    },
+    {
+      "path": "Samples/UI/osd-on.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/osd-on.wav",
+      "bytes": 33154,
+      "sha256": "93431fb3697b74f391dadb3d86de3ad5a66a3489e2d2daeecbaf6cfb6dcc1be1",
+      "gitBlob": "fd7c576a6785db8442ed82d55376f22598fe2618"
+    },
+    {
+      "path": "Samples/UI/overlay-big-pop-in.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/overlay-big-pop-in.wav",
+      "bytes": 41388,
+      "sha256": "313d24726d606c6a1c99008dfc8b8c4f98b6aa89e32ce59e4aecd91afc8fca4a",
+      "gitBlob": "a29d0f6ed098db6b8906a00fab8014c7d7fba8d5"
+    },
+    {
+      "path": "Samples/UI/overlay-big-pop-out.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/overlay-big-pop-out.wav",
+      "bytes": 41388,
+      "sha256": "8ae35783856ef9d9dc3e66dab065dbafe63aa9209ff16247c663e70234c7fede",
+      "gitBlob": "f6bf9f270cec5ddff00faf18e97c0e111c4c534c"
+    },
+    {
+      "path": "Samples/UI/overlay-pop-in.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/overlay-pop-in.wav",
+      "bytes": 41388,
+      "sha256": "52f9489abf0f99f46f6fe2b5c9160a7f0564364d4a4c78ed04b074f6710046d9",
+      "gitBlob": "bb0022baf78d8b63fdcbf743f1fcc9cbb4383e7e"
+    },
+    {
+      "path": "Samples/UI/overlay-pop-out.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/overlay-pop-out.wav",
+      "bytes": 82732,
+      "sha256": "ecf91cb574982295d71f0db9e386c2ba6507ef9d03c1923ba5e309365c845e77",
+      "gitBlob": "5013d7b5452b962f33d4263ffa19c33b4c391c7c"
+    },
+    {
+      "path": "Samples/UI/ruleset-select-fruits.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/ruleset-select-fruits.wav",
+      "bytes": 384954,
+      "sha256": "c38df2c365c0ecd65224ceff23606c1bc1fea4cc1f609985df793db159651650",
+      "gitBlob": "c8422c2e54aa9400d48783fbc523c83d2d50750a"
+    },
+    {
+      "path": "Samples/UI/ruleset-select-mania.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/ruleset-select-mania.wav",
+      "bytes": 460122,
+      "sha256": "92c2ccfdc6c679691e21b62aabef58b5acd4801bffc7a9cfc975c5e7098ee2f8",
+      "gitBlob": "72e635f4b2f7ad3a187aeae735db85fa1816686e"
+    },
+    {
+      "path": "Samples/UI/ruleset-select-osu.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/ruleset-select-osu.wav",
+      "bytes": 384954,
+      "sha256": "b6b88ea4be73093415b5493d89bf8323538314e5f956045ddd9e208ed095ff59",
+      "gitBlob": "82f75805b1f6a99f627a2a4640fe72125bbc9201"
+    },
+    {
+      "path": "Samples/UI/ruleset-select-taiko.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/ruleset-select-taiko.wav",
+      "bytes": 384954,
+      "sha256": "e7a958c5cb699cfaaec9c293e71dc9df3db23ed728cd3fad109cac604f391161",
+      "gitBlob": "fa5a76c5e7b6cf30c8d6204bd38f61d8719d1e5c"
+    },
+    {
+      "path": "Samples/UI/screen-back.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/screen-back.wav",
+      "bytes": 62060,
+      "sha256": "8491997664b7eb7f572282164205311fb32be8fa1fc148186c597b4a25d5a73b",
+      "gitBlob": "338678499dd77f4ae268b48645efd9e0f2e0736c"
+    },
+    {
+      "path": "Samples/UI/scroll-to-previous.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/scroll-to-previous.wav",
+      "bytes": 62094,
+      "sha256": "ca9057639030792e547d1d45f0d36e05df96dafabb7becde0fd574418271e82a",
+      "gitBlob": "8b7748ee0f12ff4358c180b16392e847c3799754"
+    },
+    {
+      "path": "Samples/UI/scroll-to-top.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/scroll-to-top.wav",
+      "bytes": 51762,
+      "sha256": "d6eef15008e2bba3413dbcf5e50b7dbff3a3ee10a1e440bc9c9e79635862f038",
+      "gitBlob": "7531e3fee768ac1b6f18083f2f7a9cb160ae6c57"
+    },
+    {
+      "path": "Samples/UI/settings-pop-in.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/settings-pop-in.wav",
+      "bytes": 41388,
+      "sha256": "15b7e5ca6cbac519f05190d8c36e563064654e1cfbc3b7b168958cdfd15d320e",
+      "gitBlob": "acdf3ebecc6c8078d30d8fb4d08a870609121d15"
+    },
+    {
+      "path": "Samples/UI/shutter.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/shutter.wav",
+      "bytes": 175274,
+      "sha256": "3d6115f6058b34060812d9cff0fa25f3090d8b8cd4b80a0d667420729151788f",
+      "gitBlob": "8794ed456b32d959bdd199b007233be46827f535"
+    },
+    {
+      "path": "Samples/UI/submit-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/submit-select.wav",
+      "bytes": 30154,
+      "sha256": "e9deba2be727dbd154f83fb42fb4efac0ca3b45aac2095859534a114ddc81f55",
+      "gitBlob": "9585b55666cba0f376c7b8a4ce5eb259d9302aee"
+    },
+    {
+      "path": "Samples/UI/tabselect-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/tabselect-select.wav",
+      "bytes": 41422,
+      "sha256": "ae3cac20df5caf93b23ff361e4fc8316f62ffa40e24ad6499c8f588947f3035f",
+      "gitBlob": "9d1d303698223693658ed30ff0e6f1d12cced0ae"
+    },
+    {
+      "path": "Samples/UI/toolbar-hover.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/toolbar-hover.wav",
+      "bytes": 26566,
+      "sha256": "0b4883cb9e0841ff3d25322e8b767265e8606d409f7c2756b7c46a203059bd5a",
+      "gitBlob": "152511399a553a12f844aaa0fed71a4026650c5e"
+    },
+    {
+      "path": "Samples/UI/toolbar-select.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/toolbar-select.wav",
+      "bytes": 165454,
+      "sha256": "382744b1855d7b647569183a5731e4a02d322c55258db058dc55792528f4f4d1",
+      "gitBlob": "5689eef27444045c45c9e089b491d97d8199038a"
+    },
+    {
+      "path": "Samples/UI/wave-pop-in.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/wave-pop-in.wav",
+      "bytes": 60768,
+      "sha256": "0e44e88b3cbd81b226a066ca33c1a545827dd7df1ad3232e2d170d9324c1241a",
+      "gitBlob": "5f0812530e6b9e913f31a668c2e6ec3ea07991ff"
+    },
+    {
+      "path": "Samples/UI/wave-pop-out.wav",
+      "sourcePath": "osu.Game.Resources/Samples/UI/wave-pop-out.wav",
+      "bytes": 96264,
+      "sha256": "77d451823de94853f07d6f0c2f432fdb71e93e4e5a49d3f4487c903965a86a25",
+      "gitBlob": "0396e6cdb0558daf9495607e61871e7edb318ba7"
+    },
+    {
+      "path": "Textures/Cursor/cursortrail.png",
+      "sourcePath": "osu.Game.Resources/Textures/Cursor/cursortrail.png",
+      "bytes": 361,
+      "sha256": "97060eaf39ce4a8f98bc8a4546b250e0d673acfa47299aba7d45846626c509d3",
+      "gitBlob": "9d2d7ec487d1c954600764bb039543a7e0a0d4e9"
+    },
+    {
+      "path": "Textures/Cursor/menu-cursor-additive.png",
+      "sourcePath": "osu.Game.Resources/Textures/Cursor/menu-cursor-additive.png",
+      "bytes": 2843,
+      "sha256": "4c5c9e5a9b0a1605e8a5a220f2ec72ec7d410f20b54b8f4c27fb63801f960004",
+      "gitBlob": "7d6b9ce5729b449f9ae8a028bb3cc5f0ffe3f22d"
+    },
+    {
+      "path": "Textures/Cursor/menu-cursor.png",
+      "sourcePath": "osu.Game.Resources/Textures/Cursor/menu-cursor.png",
+      "bytes": 4584,
+      "sha256": "e92153cfc0f47d21cbfbfcd910851a3eda3dc79bb28af2657d1a297298c88ca7",
+      "gitBlob": "b483f525d3dc938d2d95122c336975ed5117e6fe"
+    },
+    {
+      "path": "Textures/Icons/Logo.png",
+      "sourcePath": "osu.Game.Resources/Textures/Icons/Logo.png",
+      "bytes": 2452,
+      "sha256": "f39fb074f52e340973141f24742b3bd6866ce004950e891b7e688121af7f67c9",
+      "gitBlob": "d707ef6277ea08eaafa02cdc9abd13cda1082bc1"
+    }
+  ]
+}
