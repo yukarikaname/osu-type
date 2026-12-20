@@ -1,0 +1,31 @@
+<idea-plugin>
+    <id>dev.osutype</id>
+    <name>osu Type</name>
+    <vendor>osu-type</vendor>
+    <version>1.0.0</version>
+    <idea-version since-build="243"/>
+    <depends>com.intellij.modules.platform</depends>
+    <description><![CDATA[
+        OsuTextBox keyboard feedback and OsuCaret movement for code editors.
+        Includes original typing, deletion, confirmation, caret movement and
+        selection samples, with matching caret and selection transitions.
+    ]]></description>
+    <change-notes><![CDATA[
+        Migrated to Kotlin and aligned the implementation with OsuTextBox and
+        OsuCaret.
+    ]]></change-notes>
+    <extensions defaultExtensionNs="com.intellij">
+        <applicationService serviceImplementation="dev.osutype.config.OsuTypeSettings"/>
+        <applicationService serviceImplementation="dev.osutype.OsuTypeService"/>
+        <applicationConfigurable id="osuType.settings" displayName="osu! Type"
+                                 instance="dev.osutype.config.OsuTypeConfigurable"/>
+        <postStartupActivity implementation="dev.osutype.OsuTypeStartup"/>
+    </extensions>
+    <actions>
+        <action id="osuType.toggle" class="dev.osutype.action.ToggleOsuTypeAction"
+                text="osu! Type: Toggle Feedback" description="Enable or disable OsuTextBox feedback"
+                icon="/icons/osu.svg">
+            <add-to-group group-id="ToolsMenu" anchor="last"/>
+        </action>
+    </actions>
+</idea-plugin>

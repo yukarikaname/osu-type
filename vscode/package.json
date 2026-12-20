@@ -1,0 +1,83 @@
+{
+  "name": "osu-type",
+  "displayName": "osu! Type",
+  "description": "OsuTextBox keyboard sounds and caret feedback for code editors.",
+  "version": "1.0.0",
+  "publisher": "osu-type",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "vscode": "^1.105.0",
+    "node": ">=22"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./dist/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "dependencies": {
+    "node-web-audio-api": "2.3.0"
+  },
+  "scripts": {
+    "compile": "tsc -p tsconfig.json",
+    "watch": "tsc -w -p tsconfig.json",
+    "test": "npm run compile && node --test test/*.test.cjs",
+    "format": "prettier --write \"src/**/*.ts\" \"test/**/*.cjs\" \"package.json\" \"tsconfig.json\" \"../scripts/*.mjs\" \"../package.json\" \"../README.md\" \"../THIRD_PARTY_NOTICES.md\"",
+    "format:check": "prettier --check \"src/**/*.ts\" \"test/**/*.cjs\" \"package.json\" \"tsconfig.json\" \"../scripts/*.mjs\" \"../package.json\" \"../README.md\" \"../THIRD_PARTY_NOTICES.md\""
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "osuType.toggle",
+        "title": "osu! Type: Toggle Feedback"
+      }
+    ],
+    "configuration": {
+      "title": "osu! Type",
+      "properties": {
+        "osuType.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Enable OsuTextBox feedback."
+        },
+        "osuType.typingSounds": {
+          "type": "boolean",
+          "default": true,
+          "description": "Play original OsuTextBox keyboard samples for input, movement and selection."
+        },
+        "osuType.visualEffects": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the OsuCaret movement, selection and focus transitions."
+        },
+        "osuType.reducedMotion": {
+          "type": "boolean",
+          "default": false,
+          "description": "Reduce caret movement and pulsing while preserving its state changes."
+        },
+        "osuType.masterVolume": {
+          "type": "number",
+          "default": 0.8,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Master playback volume."
+        },
+        "osuType.typingVolume": {
+          "type": "number",
+          "default": 0.9,
+          "minimum": 0,
+          "maximum": 1,
+          "description": "Keyboard sample volume relative to the master volume."
+        }
+      }
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/vscode": "^1.105.0",
+    "prettier": "^3.6.2",
+    "typescript": "^5.9.3"
+  }
+}

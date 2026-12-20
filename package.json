@@ -1,0 +1,16 @@
+{
+  "name": "osu-type-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "osu! sound and visual feedback for VS Code and IntelliJ IDEA",
+  "license": "MIT",
+  "scripts": {
+    "assets": "node scripts/sync-assets.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs",
+    "test:vscode": "npm --prefix vscode test",
+    "package:vscode": "node scripts/package-vsix.mjs",
+    "build:idea": "cd idea && ./gradlew test buildPlugin",
+    "format": "npm --prefix vscode run format",
+    "format:check": "npm --prefix vscode run format:check"
+  }
+}
